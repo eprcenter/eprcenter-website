@@ -1,6 +1,7 @@
 :root{--ink:#0b3d22;--green:#2e7d32;--leaf:#6aa93a;--mint:#eaf3e4;--paper:#fafaf9;--line:#d8e4d0;--text:#1d2b22;--muted:#51625a;--amber:#b7791f;--radius:14px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+.nl-wrap{display: none;}
 body{margin:0;font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--text);background:var(--paper);line-height:1.7;font-size:16px}
 img{max-width:100%;height:auto}
 a{color:var(--green)}
