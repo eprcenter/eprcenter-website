@@ -2,7 +2,7 @@
   'use strict';
 
   // ====== PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE (ends with /exec) ======
-  var SHEET_URL = 'PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE';
+  var SHEET_URL = 'https://script.google.com/macros/s/AKfycbxi-63MldtlrZ_htYnjFjdv2gWWrjtDsyZl-Hu3H-TAWtDsPox8GK0ECWyHCej6796g/exec';
   // ===============================================================================
 
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
