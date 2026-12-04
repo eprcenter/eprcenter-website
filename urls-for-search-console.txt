@@ -1,0 +1,34 @@
+# Submit these in Search Console > URL Inspection > Request indexing (about 10 per day)
+# PRIORITY (do these first)
+https://eprcenter.in/
+https://eprcenter.in/buy-epr-credits.html
+https://eprcenter.in/sell-epr-credits.html
+https://eprcenter.in/what-is-epr-credit-certificate.html
+https://eprcenter.in/cpcb-epr-portal.html
+https://eprcenter.in/how-to-transfer-epr-credit-points.html
+https://eprcenter.in/plastic-epr-credits.html
+https://eprcenter.in/e-waste-epr-credits.html
+https://eprcenter.in/battery-epr-credits.html
+
+# THE REST
+https://eprcenter.in/about.html
+https://eprcenter.in/blog.html
+https://eprcenter.in/categories.html
+https://eprcenter.in/contact.html
+https://eprcenter.in/cte-consent-to-establish-epr.html
+https://eprcenter.in/cto-consent-to-operate-epr.html
+https://eprcenter.in/end-of-life-vehicle-epr-credits.html
+https://eprcenter.in/epr-credit-benefits-for-manufacturers.html
+https://eprcenter.in/epr-credit-benefits-for-recyclers.html
+https://eprcenter.in/epr-registration-licence-india.html
+https://eprcenter.in/faq.html
+https://eprcenter.in/lead-acid-battery-epr-credits.html
+https://eprcenter.in/lithium-ion-battery-epr-credits.html
+https://eprcenter.in/plastic-epr-category-1-rigid-packaging.html
+https://eprcenter.in/plastic-epr-category-2-flexible-packaging.html
+https://eprcenter.in/plastic-epr-category-3-multilayered-packaging.html
+https://eprcenter.in/plastic-epr-category-4-compostable-plastic.html
+https://eprcenter.in/privacy-policy.html
+https://eprcenter.in/terms.html
+https://eprcenter.in/used-oil-epr-credits.html
+https://eprcenter.in/waste-tyre-epr-credits.html
